@@ -1,0 +1,123 @@
+.app-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.page {
+    margin-top: 1rem;
+}
+
+.card {
+    background: #f8f9fa;
+    border: 1px solid #dfe3e8;
+    border-radius: 8px;
+    padding: 1.1rem;
+    max-width: 650px;
+    margin-bottom: 1rem;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.07);
+}
+
+input,
+textarea,
+button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 0.8rem;
+    border: 1px solid #c6ccd4;
+    border-radius: 6px;
+}
+
+button {
+    background: #1f7ed3;
+    color: white;
+    border: 0;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1666b7;
+}
+
+.error {
+    color: #c0392b;
+}
+
+.info {
+    color: #2c3e50;
+}
+
+.resources-grid {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.resource-card {
+    background: #fff;
+    border-radius: 8px;
+    border: 1px solid #d7dce8;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.resource-card h4 {
+    margin: 0;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    background: #f5f6f8;
+    color: #0f2047;
+    border: 1px solid #ced8ea;
+    padding: 6px 10px;
+    border-radius: 5px;
+}
+
+.btn.primary {
+    background: #2385f2;
+    color: #fff;
+}
+
+.search {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.navbar {
+    background: #0e238d;
+    color: white;
+    padding: 10px;
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 12px;
+}
+
+.navbar .btn {
+    margin-right: 6px;
+}
+
+.navbar .user-menu {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.navbar .user-avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #fff;
+    color: #0e238d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
